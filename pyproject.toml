@@ -1,6 +1,6 @@
 [project]
 name = "tiny-path-traversal-guard"
-version = "0.1.0"
+version = "0.1.1"
 description = "Checks a resolved file path is inside a given base directory, rejecting traversal."
 requires-python = ">=3.10"
 dependencies = []
